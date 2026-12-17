@@ -1,4 +1,1 @@
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=upload.plumstatic.com&fp=chrome&encryption=none#🇫🇷 FR ^| 734ms
-vless://83fa2b85-20ae-4905-ae8d-1f5487918612@crazy.nursatkurylys.kz:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=crazy.nursatkurylys.kz&path=%2Fapi%2Fv4%2Ff9853951e81cad0a&security=tls&sni=crazy.nursatkurylys.kz&type=ws#🇳🇱 NL ^| 738ms
-vless://83fa2b85-20ae-4905-ae8d-1f5487918612@crazy.nursatkurylys.kz:443?type=ws&security=tls&path=/api/v4/f9853951e81cad0a&sni=crazy.nursatkurylys.kz&fp=chrome#🇳🇱 NL ^| 872ms
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=upload.plumstatic.com#🇫🇷 FR ^| 897ms
+vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?type=ws&security=tls&sni=ws.holograms.media&path=%2Fws&host=ws.holograms.media#🇫🇮 FI ^| 966ms
